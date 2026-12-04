@@ -20,7 +20,7 @@ Markdown is a flexible way to edit web pages. In addition to individual words, i
 
 ## How to format text with shortcuts
 
-Markdown is a quick way to edit web pages. Markdown-formatted text can be opened with any text editor. Or it can be edited in a [web browser](https://github.com/annaesvensson/yellow-edit). Most applications support the basic Markdown syntax, some applications provide shortcuts with additional features for web pages. This allows you, for example, to add [images](https://github.com/annaesvensson/yellow-image) and [image galleries](https://github.com/annaesvensson/yellow-gallery). Shortcuts are convenient for people who don't know HTML and CSS. The available shortcuts depend on extensions installed. For custom shortcuts there's an [API for developers](https://datenstrom.se/yellow/help/api-for-developers).
+Markdown is a quick way to edit web pages. Markdown-formatted text can be opened with any text editor. Or it can be edited in a [web browser](https://github.com/annaesvensson/yellow-edit). Most applications support the basic Markdown syntax, some applications provide shortcuts with additional features for web pages. This allows you, for example, to add [images](https://github.com/annaesvensson/yellow-image) and [image galleries](https://github.com/annaesvensson/yellow-gallery). Shortcuts are convenient for people who don't know HTML and CSS. The available shortcuts depend on extensions installed. For custom shortcuts there's an [API for developers and designers](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
 
 ## Examples
 
@@ -66,8 +66,8 @@ Making a heading:
 Making links:
 
     [Link to page](/help/how-to-make-a-small-website)
-    [Link to file](/media/downloads/yellow-english.pdf)
-    [Link to website](https://datenstrom.se)
+    [Link to file](/media/downloads/yellow.pdf)
+    [Link to website](https://mayberg.se/yellow)
 
 Adding images:
 
@@ -193,5 +193,3 @@ class YellowExample {
 ## Acknowledgements
 
 This extension includes [Markdown Extra 1.9.1](https://github.com/michelf/php-markdown) by Michel Fortin. Thank you for the useful library.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

@@ -20,7 +20,7 @@ Markdown ist eine flexible Art um Webseiten zu bearbeiten. Neben einzelnen Wört
 
 ## Wie man Text mit Abkürzungen formatiert
 
-Markdown ist eine schnelle Art um Webseiten zu bearbeiten. Markdown-formatierter Text kann mit jedem Texteditor geöffnet werden. Oder es kann im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) bearbeitet werden. Die meisten Anwendungen unterstützen die grundlegende Markdown-Syntax, einige Anwendungen bieten Abkürzungen mit zusätzlichen Funktionen für Webseiten. Das gibt dir beispielsweise die Möglichkeit [Bilder](https://github.com/annaesvensson/yellow-image/tree/main/readme-de.md) und [Bildergalerien](https://github.com/annaesvensson/yellow-gallery/tree/main/readme-de.md) einzubinden. Abkürzungen sind praktisch für Leute die HTML und CSS nicht kennen. Die verfügbaren Abkürzungen hängen von den installierten Erweiterungen ab. Für eigene Abkürzungen gibt es eine [API für Entwickler](https://datenstrom.se/de/yellow/help/api-for-developers).
+Markdown ist eine schnelle Art um Webseiten zu bearbeiten. Markdown-formatierter Text kann mit jedem Texteditor geöffnet werden. Oder es kann im [Webbrowser](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md) bearbeitet werden. Die meisten Anwendungen unterstützen die grundlegende Markdown-Syntax, einige Anwendungen bieten Abkürzungen mit zusätzlichen Funktionen für Webseiten. Das gibt dir beispielsweise die Möglichkeit [Bilder](https://github.com/annaesvensson/yellow-image/tree/main/readme-de.md) und [Bildergalerien](https://github.com/annaesvensson/yellow-gallery/tree/main/readme-de.md) einzubinden. Abkürzungen sind praktisch für Leute die HTML und CSS nicht kennen. Die verfügbaren Abkürzungen hängen von den installierten Erweiterungen ab. Für eigene Abkürzungen gibt es eine [API für Entwickler und Designer](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
 
 ## Beispiele
 
@@ -66,8 +66,8 @@ Eine Überschrift erstellen:
 Links erstellen:
 
     [Link zu Seite](/help/how-to-make-a-small-website)
-    [Link zu Datei](/media/downloads/yellow-deutsch.pdf)
-    [Link zu Webseite](https://datenstrom.se/de/)
+    [Link zu Datei](/media/downloads/yellow.pdf)
+    [Link zu Webseite](https://mayberg.se/yellow)
 
 Bilder hinzufügen:
 
@@ -193,5 +193,3 @@ class YellowExample {
 ## Danksagung
 
 Diese Erweiterung enthält [Markdown Extra 1.9.1](https://github.com/michelf/php-markdown) von Michel Fortin. Danke für die nützliche Bibliothek.
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

@@ -20,7 +20,7 @@ Markdown är ett flexibelt sätt att redigera webbsidor. Förutom enskilda ord k
 
 ## Hur man formaterar text med förkortningar
 
-Markdown är ett snabbt sätt att redigera webbsidor. Markdown-formaterad text kan öppnas med vilken textredigerare som helst. Eller så kan den redigeras i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md). De flesta applikationer stöder den grundläggande Markdown-syntaxen, vissa applikationer tillhandahåller förkortningar med ytterligare funktioner för webbsidor. Detta ger dig möjlighet att till exempel lägga till [bilder](https://github.com/annaesvensson/yellow-image/tree/main/readme-sv.md) och [bildgallerier](https://github.com/annaesvensson/yellow-gallery/tree/main/readme-sv.md). Förkortningar är praktiska för människor som inte kan HTML och CSS. De tillgängliga förkortningar beror på installerade tillägg. För egna förkortningar finns det ett [API för utvecklare](https://datenstrom.se/sv/yellow/help/api-for-developers).
+Markdown är ett snabbt sätt att redigera webbsidor. Markdown-formaterad text kan öppnas med vilken textredigerare som helst. Eller så kan den redigeras i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md). De flesta applikationer stöder den grundläggande Markdown-syntaxen, vissa applikationer tillhandahåller förkortningar med ytterligare funktioner för webbsidor. Detta ger dig möjlighet att till exempel lägga till [bilder](https://github.com/annaesvensson/yellow-image/tree/main/readme-sv.md) och [bildgallerier](https://github.com/annaesvensson/yellow-gallery/tree/main/readme-sv.md). Förkortningar är praktiska för människor som inte kan HTML och CSS. De tillgängliga förkortningar beror på installerade tillägg. För egna förkortningar finns det ett [API för utvecklare och formgivare](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
 
 ## Exempel
 
@@ -66,8 +66,8 @@ Skapa en rubrik:
 Skapa länkar:
 
     [Länk till sidan](/help/how-to-make-a-small-website)
-    [Länk till fil](/media/downloads/yellow-svenska.pdf)
-    [Länk till webbplats](https://datenstrom.se/sv/)
+    [Länk till fil](/media/downloads/yellow.pdf)
+    [Länk till webbplats](https://mayberg.se/yellow)
 
 Lägga till bilder:
 
@@ -193,5 +193,3 @@ class YellowExample {
 ## Tack
 
 Detta tillägg innehåller [Markdown Extra 1.9.1](https://github.com/michelf/php-markdown) av Michel Fortin. Tack för det användbara biblioteket.
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
