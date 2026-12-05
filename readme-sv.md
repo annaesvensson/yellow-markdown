@@ -1,6 +1,6 @@
 # Markdown 1.0.1
 
-Textformatering för människor. Utvecklad av Anna Svensson.
+Textformatering för människor och maskiner. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
@@ -20,7 +20,7 @@ Markdown är ett flexibelt sätt att redigera webbsidor. Förutom enskilda ord k
 
 ## Hur man formaterar text med förkortningar
 
-Markdown är ett snabbt sätt att redigera webbsidor. Markdown-formaterad text kan öppnas med vilken textredigerare som helst. Eller så kan den redigeras i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md). De flesta applikationer stöder den grundläggande Markdown-syntaxen, vissa applikationer tillhandahåller förkortningar med ytterligare funktioner för webbsidor. Detta ger dig möjlighet att till exempel lägga till [bilder](https://github.com/annaesvensson/yellow-image/tree/main/readme-sv.md) och [bildgallerier](https://github.com/annaesvensson/yellow-gallery/tree/main/readme-sv.md). Förkortningar är praktiska för människor som inte kan HTML och CSS. De tillgängliga förkortningar beror på installerade tillägg. För egna förkortningar finns det ett [API för utvecklare och formgivare](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
+Markdown är ett snabbt sätt att redigera webbsidor. Markdown-formaterad text kan öppnas med vilken textredigerare som helst. Eller så kan den redigeras i en [webbläsare](https://github.com/annaesvensson/yellow-edit/tree/main/readme-de.md). De flesta applikationer stöder den grundläggande Markdown-syntaxen, vissa applikationer tillhandahåller förkortningar med ytterligare funktioner för webbsidor. Detta ger dig möjlighet att till exempel lägga till [bilder](https://github.com/annaesvensson/yellow-image/tree/main/readme-sv.md), [bildgallerier](https://github.com/annaesvensson/yellow-gallery/tree/main/readme-sv.md) och [bildreglage](https://github.com/annaesvensson/yellow-slider/tree/main/readme-sv.md). Förkortningar är praktiska för människor som inte kan HTML och CSS. De tillgängliga förkortningar beror på installerade tillägg. För egna förkortningar finns det ett [API för utvecklare och formgivare](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
 
 ## Exempel
 
