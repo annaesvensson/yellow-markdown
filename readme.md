@@ -1,6 +1,6 @@
 # Markdown 1.0.1
 
-Text formatting for humans and machines. Developed by Anna Svensson.
+Text formatting for humans and machines. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
@@ -16,7 +16,7 @@ The default content parser is defined in file `system/extensions/yellow-system.i
 
 ## How to format text with block elements
 
-Markdown is a flexible way to edit web pages. In addition to individual words, it can also be used to format entire paragraphs. Start each line with a `?` character to make a collapsible block element. Start each line with a `!` character to make a general block element. This allows you, for example, to emphasise an entire paragraph in a special color or font. Block elements can be customised with [CSS](https://datenstrom.se/yellow/help/how-to-customise-html-and-css). If you are a web developer you are probably asking, does this mean I can add `<div>...</div>` to a web page and where have you been all my life? The answer is yes and like a diamond in the ground it was waiting to be found.
+Markdown is a flexible way to edit web pages. In addition to individual words, it can also be used to format entire paragraphs. Start each line with a `?` character to make a collapsible block element. Start each line with a `!` character to make a general block element. This allows you, for example, to emphasise an entire paragraph in a special color or font. Block elements can be customised with CSS. If you are a web developer you are probably asking, does this mean I can add `<div>...</div>` to a web page and where have you been all my life? The answer is yes and like a diamond in the ground it was waiting to be found.
 
 ## How to format text with shortcuts
 

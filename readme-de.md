@@ -1,6 +1,6 @@
 # Markdown 1.0.1
 
-Textformatierung für Menschen und Maschinen. Entwickelt von Anna Svensson.
+Textformatierung für Menschen und Maschinen. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
@@ -16,7 +16,7 @@ Der Standard-Inhaltsparser wird in der Datei `system/extensions/yellow-system.in
 
 ## Wie man Text mit Blockelementen formatiert
 
-Markdown ist eine flexible Art um Webseiten zu bearbeiten. Neben einzelnen Wörtern, kann es auch verwendet werden um ganze Absätze zu formatieren. Beginne jede Zeile mit dem Zeichen `?` um ein ausklappbares Blockelement zu erstellen. Beginne jede Zeile mit dem Zeichen `!` um ein allgemeines Blockelement zu erstellen. Das gibt dir beispielsweise die Möglichkeit einen ganzen Absatz in einer besonderen Farbe oder Schriftart hervorzuheben. Blockelemente können mit [CSS](https://datenstrom.se/de/yellow/help/how-to-customise-html-and-css) angepasst werden. Als Webentwickler fragst du dich wahrscheinlich, kann ich damit `<div>...</div>` zu einer Webseite hinzufügen und wo warst du mein ganzes Leben lang? Die Antwort lautet ja und wie ein Diamant im Boden wartete er darauf gefunden zu werden.
+Markdown ist eine flexible Art um Webseiten zu bearbeiten. Neben einzelnen Wörtern, kann es auch verwendet werden um ganze Absätze zu formatieren. Beginne jede Zeile mit dem Zeichen `?` um ein ausklappbares Blockelement zu erstellen. Beginne jede Zeile mit dem Zeichen `!` um ein allgemeines Blockelement zu erstellen. Das gibt dir beispielsweise die Möglichkeit einen ganzen Absatz in einer besonderen Farbe oder Schriftart hervorzuheben. Blockelemente können mit CSS angepasst werden. Als Webentwickler fragst du dich wahrscheinlich, kann ich damit `<div>...</div>` zu einer Webseite hinzufügen und wo warst du mein ganzes Leben lang? Die Antwort lautet ja und wie ein Diamant im Boden wartete er darauf gefunden zu werden.
 
 ## Wie man Text mit Abkürzungen formatiert
 
