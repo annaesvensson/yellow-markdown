@@ -3832,7 +3832,7 @@ class MarkdownExtraParser extends MarkdownParser {
 	}
 }
 
-// Markdown parser, Copyright Datenstrom and contributors, License EUPLv1.2-only
+// Markdown parser, Copyright various contributors, License EUPLv1.2-only
 
 class YellowMarkdownParser extends MarkdownExtraParser {
     public $yellow;             // access to API
