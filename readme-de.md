@@ -65,9 +65,9 @@ Eine Überschrift erstellen:
 
 Links erstellen:
 
-    [Link zu Seite](/help/how-to-make-a-small-website)
+    [Link zu Seite](/wiki/wiki-example-page)
     [Link zu Datei](/media/downloads/yellow.pdf)
-    [Link zu Webseite](https://mayberg.se/yellow)
+    [Link zu Webseite](https://mayberg.se/yellow-content-management-system)
 
 Bilder hinzufügen:
 

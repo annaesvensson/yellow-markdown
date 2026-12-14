@@ -65,9 +65,9 @@ Making a heading:
 
 Making links:
 
-    [Link to page](/help/how-to-make-a-small-website)
+    [Link to page](/wiki/wiki-example-page)
     [Link to file](/media/downloads/yellow.pdf)
-    [Link to website](https://mayberg.se/yellow)
+    [Link to website](https://mayberg.se/yellow-content-management-system)
 
 Adding images:
 

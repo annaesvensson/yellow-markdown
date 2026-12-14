@@ -65,9 +65,9 @@ Skapa en rubrik:
 
 Skapa länkar:
 
-    [Länk till sidan](/help/how-to-make-a-small-website)
+    [Länk till sidan](/wiki/wiki-example-page)
     [Länk till fil](/media/downloads/yellow.pdf)
-    [Länk till webbplats](https://mayberg.se/yellow)
+    [Länk till webbplats](https://mayberg.se/yellow-content-management-system)
 
 Lägga till bilder:
 
