@@ -24,7 +24,7 @@ Markdown är ett snabbt sätt att redigera webbsidor. Markdown-formaterad text k
 
 ## Exempel
 
-Innehållsfil med namn på sidas och text:
+Innehållsfil med namn på sidan och text:
 
     ---
     Title: Exempelsida
