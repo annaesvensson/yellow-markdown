@@ -67,7 +67,7 @@ Skapa länkar:
 
     [Länk till sidan](/wiki/wiki-example-page)
     [Länk till fil](/media/downloads/yellow.pdf)
-    [Länk till webbplats](https://mayberg.se/yellow-content-management-system)
+    [Länk till webbplats](http://website/yellow-content-management-system)
 
 Lägga till bilder:
 

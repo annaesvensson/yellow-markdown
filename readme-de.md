@@ -67,7 +67,7 @@ Links erstellen:
 
     [Link zu Seite](/wiki/wiki-example-page)
     [Link zu Datei](/media/downloads/yellow.pdf)
-    [Link zu Webseite](https://mayberg.se/yellow-content-management-system)
+    [Link zu Webseite](http://website/yellow-content-management-system)
 
 Bilder hinzufügen:
 
