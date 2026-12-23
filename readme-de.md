@@ -134,7 +134,7 @@ Ausklappbare Blöcke benutzen:
     ? Neuste Informationen
     ?
     ? Hier ist ein ausklappbares Blockelement das
-    ? standardmässig angezeigt wird. Man kann es einklappen
+    ? standardmäßig angezeigt wird. Man kann es einklappen
     ? indem man auf den ersten Absatz klickt.
 
 Allgemeine Blöcke benutzen:
